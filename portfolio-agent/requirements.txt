@@ -1,0 +1,10 @@
+langchain-ollama
+langchain_core
+langchain
+langgraph
+flask
+flask-cors
+chromadb
+langchain-community
+langchain-chroma
+mysql-connector-python
