@@ -1,0 +1,2 @@
+portfolio-agent/chroma_db/**/*.bin filter=lfs diff=lfs merge=lfs -text
+portfolio-agent/chroma_db/*.sqlite3 filter=lfs diff=lfs merge=lfs -text
